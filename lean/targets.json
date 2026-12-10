@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-020645-9AAB-HartRowleyGreedyPrefixSuffixEquality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $(W,R)$ be a Coxeter system with Coxeter length $\\ell$. An involution has order exactly two. An involution $u$ is a prefix of $w$ if $w=uv$ and $\\ell(w)=\\ell(u)+\\ell(v)$ for some $v\\in W$. It is a suffix if $w=vu$ and $\\ell(w)=\\ell(v)+\\ell(u)$ for some $v\\in W$.\n\nSuppose every nonidentity element of $W$ has a unique involution prefix of maximum Coxeter length. Inversion gives a unique involution suffix of maximum length for every nonidentity element as well. Starting at $w$, repeatedly remove the longest involution prefix and continue with the right residual until the identity is reached. Count the removed factors. Define the suffix count by repeatedly removing the longest involution suffix and continuing with the left residual. Both counts are zero at the identity.\n\nDo the two counts agree for every $w\\in W$ in every Coxeter system with this ancestor property?",
+          "title": "Hart–Rowley’s question on equality of greedy involution prefix and suffix counts",
+          "value": "The question asks whether the number of factors in the ancestor decomposition is invariant under inversion. Equivalently, it asks whether starting the greedy decomposition from either side gives the same count."
+        },
+        "zh": {
+          "statement": "设 $(W,R)$ 为 Coxeter 系统，$\\ell$ 为其 Coxeter 长度。对合指阶恰为 $2$ 的元素。若存在 $v\\in W$ 使 $w=uv$ 且 $\\ell(w)=\\ell(u)+\\ell(v)$，则对合 $u$ 是 $w$ 的前缀。若存在 $v\\in W$ 使 $w=vu$ 且 $\\ell(w)=\\ell(v)+\\ell(u)$，则 $u$ 是 $w$ 的后缀。\n\n假设 $W$ 的每个非单位元都有唯一一个 Coxeter 长度最大的对合前缀。取逆可知，每个非单位元也有唯一一个长度最大的对合后缀。从 $w$ 出发，每步移去最长的对合前缀，对剩下的右因子重复这一操作，直至到达单位元，并记录移去的因子数。同样，每步移去最长的对合后缀，再对剩下的左因子重复操作，得到后缀分解的因子数。单位元的两种因子数均为零。\n\n在每个具有这一祖先性质的 Coxeter 系统中，对任意 $w\\in W$，这两种因子数是否相等？",
+          "title": "Hart–Rowley 关于贪心对合前缀与后缀分解因子数相等的问题",
+          "value": "本题询问祖先分解的因子数在取逆下是否保持不变。等价地，从左侧或右侧开始贪心分解，所得因子数是否相同？"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sarah B. Hart",
+          "Peter J. Rowley"
+        ],
+        "locator": "§3 (Conclusion), final paragraph before References, printed p. 5 and PDF p. 5. The ancestor property and prefix count are defined in §1, printed p. 2.",
+        "path": "README.md",
+        "prior_credit": "Hart and Rowley posed the equality tentatively in arXiv:2502.00777v1. TrureTuring contributors refute the universal equality in D5.S3.FiniteGroups.HartRowleyGreedyRefutation.result at 127a4c4469f9961df7d842b65d95551a569210a7, using a qualifying Coxeter system of type A3 and an element with counts three and two.",
+        "revision": "7606adf3767399d07b241b5321b42ed40853f937",
+        "sha256": "6813b9bf705213f2618a194c003eca1c579e9223bd90fdec5ee5f08f96f8621c"
+      },
+      "state": "preparing",
+      "target_digest": "81b56b99a4d059a8e7a4f1ca2158af09b9d851356b2c0110bbb346d9b16af6fc"
+    }
+  }
 }
