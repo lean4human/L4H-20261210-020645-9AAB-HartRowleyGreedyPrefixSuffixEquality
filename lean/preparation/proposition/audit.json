@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the identity the defining length equality would force the prefix to have length zero, contradicting the required order two.",
+      "clause": "involution-prefix",
+      "conclusion": "Substitution of the unique right factor into the additive length equation gives exactly the third conjunct of the frozen prefix predicate.",
+      "definitions": "The source's length is the Coxeter length for the distinguished generating set. The group equation forces the right factor to be the inverse of the prefix times the original element.",
+      "dependencies": "The equivalence uses group cancellation and the Coxeter system's length. The length function takes value zero exactly at the identity.",
+      "hypotheses": "The prefix candidate is a group element of order exactly two. In the Lean conjunction, the square is the identity and the separate inequality excludes order one.",
+      "nonvacuity": "In the standard two-element Coxeter group, its simple reflection is an involution prefix of itself, using the identity as the right factor.",
+      "quantifiers": "The Coxeter system and the elements under consideration are arbitrary. The right factor in the source has an existential quantifier, and its value is forced by cancellation.",
+      "scope_and_credit": "The prefix condition is stated in the original abstract and introduced in Section One. The exact order requirement appears in the displayed definition of involution prefixes on page two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A suffix can be the entire element when it is an involution. The identity left residual then has Coxeter length zero.",
+      "clause": "involution-suffix",
+      "conclusion": "The frozen predicate puts the length of the left residual first and the length of the suffix second, matching the displayed source order.",
+      "definitions": "The suffix occurs on the right of the product. The remaining factor is the original element multiplied on the right by the inverse of the suffix.",
+      "dependencies": "Right cancellation yields the displayed left residual. Taking inverses preserves Coxeter length and exchanges these two factor positions.",
+      "hypotheses": "As in the preceding prefix sentence, the candidate has exact order two and the factorization must be length additive for the same Coxeter length.",
+      "nonvacuity": "A simple reflection is a suffix of itself in a Coxeter system with a simple generator, so the predicate admits concrete examples.",
+      "quantifiers": "For each original element and each candidate involution the source asks for some left factor. Right cancellation uniquely determines that factor.",
+      "scope_and_credit": "The right-hand version implements the suffix definitions introduced in the final paragraph of Hart and Rowley's Section Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The hypothesis omits the identity. When the element has exact order two, it is its own longest involution prefix because the full-length condition forces the residual to be the identity.",
+      "clause": "ancestor-property",
+      "conclusion": "The frozen unique-existence binder and the universal length comparison encode precisely the singleton condition on the source's set of longest involution prefixes.",
+      "definitions": "An ancestor satisfies the involution-prefix predicate and compares its Coxeter length to the length of every involution prefix of the same element.",
+      "dependencies": "The comparison takes place in the natural numbers using the Coxeter length. The witness and every competitor must satisfy the same left-factor and length-additivity conditions.",
+      "hypotheses": "The group-wide property is assumed for the system in the equality question. It supplies both existence and uniqueness and is available at every nonidentity residual.",
+      "nonvacuity": "The rank-one Coxeter group satisfies this group-wide condition. The fixed upstream qualification also certifies it for the type A system of rank three.",
+      "quantifiers": "The hypothesis ranges over every nonidentity group element. Each such element has exactly one chosen prefix whose length is at least the length of each competing involution prefix.",
+      "scope_and_credit": "Property One dot One on page two provides this hypothesis. Conjecture One dot Two, in the next paragraph, separately asks whether every finite Coxeter group satisfies it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The existence-and-uniqueness transfer is needed at nonidentity elements. The counting recursion returns zero at identity before selecting a suffix.",
+      "clause": "suffix-uniqueness",
+      "conclusion": "The inverse of that prefix is a suffix of maximum Coxeter length. Inversion transfers equality of any two maximum choices, yielding the required uniqueness.",
+      "definitions": "Inverting a length-additive suffix factorization gives a length-additive prefix factorization of the inverse element. Inversion preserves length and carries exact-order-two factors to exact-order-two factors.",
+      "dependencies": "The preceding suffix characterization identifies the two factor predicates. Coxeter length invariance under inversion transports the global comparison of lengths.",
+      "hypotheses": "The inverse of a nonidentity element is nonidentity, so the same group-wide ancestor hypothesis selects its unique longest involution prefix.",
+      "nonvacuity": "The inverse of a simple reflection is itself, so the transfer applies even to the nonidentity element of the rank-one system.",
+      "quantifiers": "The theorem takes an arbitrary nonidentity element of the qualifying system. Its last universal binder compares the candidate with every longest suffix.",
+      "scope_and_credit": "The inverse correspondence is given in the original Section Three. The frozen lemma uses it to carry the group-wide existence and uniqueness to the suffix side.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The frozen recursion takes the value zero on the identity on both sides. An element of order two can be removed in one step on either side.",
+      "clause": "greedy-recursion",
+      "conclusion": "At every nonidentity stage the defining equation adds one for the factor just removed. The result counts the factors in the recursively chosen ancestor decomposition.",
+      "definitions": "The false branch removes the longest prefix and recurses on the right residual. The true branch removes the longest suffix and recurses on the left residual.",
+      "dependencies": "The recursion uses the chosen prefix and suffix from the two existence-and-uniqueness statements. The residual-drop theorem supplies the decrease for either side.",
+      "hypotheses": "Each selected factor is an involution of positive Coxeter length. Length additivity makes the new residual strictly shorter, justifying recursion on the natural-valued Coxeter length.",
+      "nonvacuity": "For a simple reflection the next residual is the identity and the result is one. The fixed disproof also exhibits unequal positive counts in a qualifying system.",
+      "quantifiers": "For any starting element, either fixed choice of side defines a count, and the same maximum-length rule applies at each of its successive residuals.",
+      "scope_and_credit": "Section One defines the prefix count and the empty decomposition convention. The final paragraph of Section Three gives the suffix version and an example of two decompositions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal binder includes the identity, where each count returns zero. The index and carrier types have no finiteness or rank condition in the frozen statement.",
+      "clause": "universal-equality",
+      "conclusion": "The frozen target asserts the tentative universal equality of the two counts. The separately credited Trureturing declaration has the negation of the matching universal proposition.",
+      "definitions": "Both sides use the same count function, system, hypothesis and input element. The side parameter selects prefix removal on the left of the equation and suffix removal on its right.",
+      "dependencies": "The equality refers to the two well-founded recursions on genuine Coxeter length. The saved prior-solution reference points to the fixed declaration that negates the full equality.",
+      "hypotheses": "The substantive condition is the group-wide ancestor property. A decidable equality instance is available classically for each carrier and serves the identity test.",
+      "nonvacuity": "The qualifying Coxeter system on permutations of four letters satisfies the group-wide hypothesis. Its fixed witness has prefix count three and suffix count two.",
+      "quantifiers": "The frozen target quantifies over the generating index type, the group, its Coxeter matrix and system, the group-wide ancestor property, and every element of the carrier.",
+      "scope_and_credit": "Hart and Rowley posed this tentative equality in the closing paragraph of the original preprint on page five. Trureturing contributors are credited separately for the fixed Lean disproof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0eaed34bab91e6f295599788d672f7ed3469805b98fb85e205e18be442285a87",
+  "repository": "lean4human/L4H-20261210-020645-9AAB-HartRowleyGreedyPrefixSuffixEquality",
+  "reviewer_operation": "site-review-v23EjkwefkLCb7A4_ez1QBVAi_wCM9SJbPf0WaMzoHg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original first-version preprint supplies the prefix criterion in the abstract and Section One, the exact-order-two and longest-prefix definitions and group-wide ancestor hypothesis on page two, and the recursive count with the identity convention. The final paragraph on page five supplies the suffix construction, the inversion correspondence and the tentative equality for any element. The six clauses cover the definitions, both factor positions, the hypothesis, the recursive counts and the complete universal proposition. The two numbered conjectures on page two and the proved Coxeter-element results have their own scope.",
+  "source_digest": "6813b9bf705213f2618a194c003eca1c579e9223bd90fdec5ee5f08f96f8621c",
+  "target_id": "proposition"
+}

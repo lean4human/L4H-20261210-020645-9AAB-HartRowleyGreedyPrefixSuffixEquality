@@ -24,6 +24,30 @@
           "value": "本题询问祖先分解的因子数在取逆下是否保持不变。等价地，从左侧或右侧开始贪心分解，所得因子数是否相同？"
         }
       },
+      "review": {
+        "boundary_cases": "The identity has both counts zero. For an element of order two the full factor can be removed immediately. At any nonidentity residual, the chosen factor has positive Coxeter length, so the next residual has smaller length.",
+        "correspondence": {
+          "conclusion": "For every group element, the number of steps obtained by removing longest involution prefixes equals the number of steps obtained by removing longest involution suffixes.",
+          "correspondence": "The frozen predicates express the forced right and left residuals through multiplication by the inverse factor. The same well-founded recursion counts the removals for each side and takes value zero at the identity.",
+          "definitions": "The paper defines an involution prefix by exact order two and a length-additive left factorization. An ancestor has maximum Coxeter length among all such prefixes. The right-hand construction makes the corresponding choices for suffixes.",
+          "hypotheses": "Every nonidentity element of the Coxeter system has exactly one involution prefix of greatest Coxeter length. Taking inverses derives the equivalent suffix condition for the whole system.",
+          "reviewer": "site-review-v23EjkwefkLCb7A4_ez1QBVAi_wCM9SJbPf0WaMzoHg",
+          "scope": "The statement is the unnumbered tentative equality in Section Three. The two numbered conjectures on page two ask independently about the finite-group ancestor property and the conditional rank bound.",
+          "source_statement": "Sarah B. Hart and Peter J. Rowley tentatively suggest equality of the involution length and the suffix involution length of any element in the final paragraph of Section Three on page five of the first arXiv version."
+        },
+        "dependencies": "The correspondence uses the Coxeter length from Mathlib, group inversion and cancellation, the unique longest-prefix hypothesis and well-founded recursion on natural-number length. The original source is the Hart and Rowley preprint and the fixed Lean refutation has a separate prior-solution reference.",
+        "domains": "The variables describe a Coxeter matrix and a group equipped with its Coxeter system. The element ranges over the whole carrier. The formal proposition uses Lean's Type universe and imposes no finite cardinality or rank condition.",
+        "evidence": {
+          "audit_sha256": "ba860f73e947f44db82faae81f199a8497582f9bff24e6d474fc051d8ce11e2c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0eaed34bab91e6f295599788d672f7ed3469805b98fb85e205e18be442285a87"
+        },
+        "nonvacuity": "The group-wide hypothesis holds in the rank-one example and in the fixed type A Coxeter system of rank three. The latter system has a stated witness whose two counts differ.",
+        "preparer": "site-publication-7606adf3767399d07b241b5321b42ed40853f937",
+        "reviewer": "site-review-v23EjkwefkLCb7A4_ez1QBVAi_wCM9SJbPf0WaMzoHg",
+        "source_sha256": "6813b9bf705213f2618a194c003eca1c579e9223bd90fdec5ee5f08f96f8621c",
+        "target_digest": "81b56b99a4d059a8e7a4f1ca2158af09b9d851356b2c0110bbb346d9b16af6fc"
+      },
       "source": {
         "authors": [
           "Sarah B. Hart",
@@ -35,7 +59,7 @@
         "revision": "7606adf3767399d07b241b5321b42ed40853f937",
         "sha256": "6813b9bf705213f2618a194c003eca1c579e9223bd90fdec5ee5f08f96f8621c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "81b56b99a4d059a8e7a4f1ca2158af09b9d851356b2c0110bbb346d9b16af6fc"
     }
   }
